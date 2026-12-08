@@ -103,7 +103,8 @@ h1 {
   height: fit-content;
   align-self: start;
   padding: 5px;
-  background: rgb(31, 69, 252);
+  background: #313131;
+  border: 3px solid var(--brand-color);
   border-radius: 15px;
   overflow: visible;
   color: rgb(202, 202, 202);

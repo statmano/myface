@@ -8,6 +8,7 @@
 }
 
 body {
+  --brand-color: orange;
     background-image: repeating-linear-gradient(
       135deg,
       rgba(2, 2, 2, 0.08) 0px,
@@ -92,7 +93,8 @@ h1 {
   grid-column-start: 1;
   grid-column-end: 3;
   padding: 5px;
-  background: rgb(31, 69, 252);
+  background: #313131;
+  border: 3px solid var(--brand-color);
   color: rgb(202, 202, 202);
 }
 
